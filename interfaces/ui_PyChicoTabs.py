@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'PyChicoTabsCEVUdk.ui'
+## Form generated from reading UI file 'PyChicoTabskPwUVb.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.12.1
 ##
@@ -45,7 +45,7 @@ class Ui_fundao(object):
         self.frame_rodape.setFrameShadow(QFrame.Shadow.Sunken)
         self.frame_logo = QFrame(fundao)
         self.frame_logo.setObjectName(u"frame_logo")
-        self.frame_logo.setGeometry(QRect(110, 70, 200, 200))
+        self.frame_logo.setGeometry(QRect(150, 40, 200, 200))
         sizePolicy.setHeightForWidth(self.frame_logo.sizePolicy().hasHeightForWidth())
         self.frame_logo.setSizePolicy(sizePolicy)
         self.frame_logo.setMinimumSize(QSize(200, 200))
@@ -61,6 +61,17 @@ class Ui_fundao(object):
         self.lbl_logo.setSizePolicy(sizePolicy)
         self.lbl_logo.setMinimumSize(QSize(200, 200))
         self.lbl_logo.setMaximumSize(QSize(200, 200))
+        self.frame_menu = QFrame(fundao)
+        self.frame_menu.setObjectName(u"frame_menu")
+        self.frame_menu.setGeometry(QRect(150, 260, 200, 200))
+        sizePolicy.setHeightForWidth(self.frame_menu.sizePolicy().hasHeightForWidth())
+        self.frame_menu.setSizePolicy(sizePolicy)
+        self.frame_menu.setMinimumSize(QSize(200, 200))
+        self.frame_menu.setMaximumSize(QSize(200, 200))
+        self.frame_menu.setStyleSheet(u"background-color: transparent;\n"
+"border: none;")
+        self.frame_menu.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_menu.setFrameShadow(QFrame.Shadow.Raised)
 
         self.retranslateUi(fundao)
 
