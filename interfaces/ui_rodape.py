@@ -29,8 +29,8 @@ class Ui_frame_rodape(object):
         sizePolicy.setVerticalStretch(0)
         sizePolicy.setHeightForWidth(frame_rodape.sizePolicy().hasHeightForWidth())
         frame_rodape.setSizePolicy(sizePolicy)
-        frame_rodape.setMinimumSize(QSize(860, 130))
-        frame_rodape.setMaximumSize(QSize(900, 170))
+        frame_rodape.setMinimumSize(QSize(884, 170))
+        frame_rodape.setMaximumSize(QSize(884, 170))
         frame_rodape.setStyleSheet(u"\n"
 "background-color: transparent;\n"
 "border: none;\n"

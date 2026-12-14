@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+
+################################################################################
+## Form generated from reading UI file 'PyChicoTabsxcKRmN.ui'
+##
+## Created by: Qt User Interface Compiler version 6.12.1
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
+
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
+    QFont, QFontDatabase, QGradient, QIcon,
+    QImage, QKeySequence, QLinearGradient, QPainter,
+    QPalette, QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QApplication, QFrame, QSizePolicy, QWidget)
+
+class Ui_fundao(object):
+    def setupUi(self, fundao):
+        if not fundao.objectName():
+            fundao.setObjectName(u"fundao")
+        fundao.resize(1200, 700)
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(fundao.sizePolicy().hasHeightForWidth())
+        fundao.setSizePolicy(sizePolicy)
+        fundao.setMinimumSize(QSize(1200, 700))
+        fundao.setMaximumSize(QSize(1200, 700))
+        fundao.setStyleSheet(u"")
+        self.frame_rodape = QFrame(fundao)
+        self.frame_rodape.setObjectName(u"frame_rodape")
+        self.frame_rodape.setGeometry(QRect(150, 490, 884, 170))
+        sizePolicy.setHeightForWidth(self.frame_rodape.sizePolicy().hasHeightForWidth())
+        self.frame_rodape.setSizePolicy(sizePolicy)
+        self.frame_rodape.setMinimumSize(QSize(884, 170))
+        self.frame_rodape.setMaximumSize(QSize(884, 170))
+        self.frame_rodape.setStyleSheet(u"background-color: transparent;\n"
+"border: none;\n"
+"")
+        self.frame_rodape.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_rodape.setFrameShadow(QFrame.Shadow.Sunken)
+        self.frame_logo = QFrame(fundao)
+        self.frame_logo.setObjectName(u"frame_logo")
+        self.frame_logo.setGeometry(QRect(110, 70, 200, 200))
+        sizePolicy.setHeightForWidth(self.frame_logo.sizePolicy().hasHeightForWidth())
+        self.frame_logo.setSizePolicy(sizePolicy)
+        self.frame_logo.setMinimumSize(QSize(200, 200))
+        self.frame_logo.setMaximumSize(QSize(200, 200))
+        self.frame_logo.setStyleSheet(u"background-color: rgba(8, 11, 10, 190);\n"
+"    border: 2px solid #00FF00;\n"
+"    border-radius: 10px;")
+        self.frame_logo.setFrameShape(QFrame.Shape.NoFrame)
+        self.frame_logo.setFrameShadow(QFrame.Shadow.Raised)
+
+        self.retranslateUi(fundao)
+
+        QMetaObject.connectSlotsByName(fundao)
+    # setupUi
+
+    def retranslateUi(self, fundao):
+        fundao.setWindowTitle(QCoreApplication.translate("fundao", u"Form", None))
+    # retranslateUi
+

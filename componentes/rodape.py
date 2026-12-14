@@ -3,19 +3,23 @@ from interfaces import ui_rodape
 from PySide6.QtCore import QTimer
 from utilitarios import data
 from PySide6.QtGui import QPixmap
-
-from pathlib import Path
+import os
 
 class Rodape_Sistema(ui_rodape.Ui_frame_rodape):
     def __init__(self,window):
         self.setupUi(window)
-        print(self.__dict__.keys())
-        moldura = QPixmap("../imagens/img_rodape.png")
+
+        caminho = os.path.join(
+            os.path.dirname(__file__),
+            "..",
+            "imagens",
+            "img_rodape.png"
+        )
+
+        moldura = QPixmap(caminho)
         self.lbl_moldura.setPixmap(moldura)
         self.lbl_moldura.setScaledContents(True)
         self.lbl_moldura.raise_()
-        print("Imagem:",moldura.size())
-        print("Label:",self.lbl_moldura.size())
 
         self.relogio = QTimer()
         self.relogio.timeout.connect(self.AtualizarHora)
