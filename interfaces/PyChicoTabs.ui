@@ -137,6 +137,12 @@ border: none;</string>
       <height>200</height>
      </size>
     </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel#lbl_logo {
+    background-color: transparent;
+    border: none;
+}</string>
+    </property>
     <property name="text">
      <string>TextLabel</string>
     </property>
@@ -175,6 +181,40 @@ border: none;</string>
    </property>
    <property name="frameShape">
     <enum>QFrame::Shape::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lista">
+   <property name="geometry">
+    <rect>
+     <x>811</x>
+     <y>40</y>
+     <width>220</width>
+     <height>420</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>220</width>
+     <height>420</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>220</width>
+     <height>420</height>
+    </size>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
    </property>
    <property name="frameShadow">
     <enum>QFrame::Shadow::Raised</enum>

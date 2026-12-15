@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'PyChicoTabskPwUVb.ui'
+## Form generated from reading UI file 'PyChicoTabsPQzAjN.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.12.1
 ##
@@ -61,6 +61,10 @@ class Ui_fundao(object):
         self.lbl_logo.setSizePolicy(sizePolicy)
         self.lbl_logo.setMinimumSize(QSize(200, 200))
         self.lbl_logo.setMaximumSize(QSize(200, 200))
+        self.lbl_logo.setStyleSheet(u"QLabel#lbl_logo {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"}")
         self.frame_menu = QFrame(fundao)
         self.frame_menu.setObjectName(u"frame_menu")
         self.frame_menu.setGeometry(QRect(150, 260, 200, 200))
@@ -72,6 +76,18 @@ class Ui_fundao(object):
 "border: none;")
         self.frame_menu.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_menu.setFrameShadow(QFrame.Shadow.Raised)
+        self.frame_lista = QFrame(fundao)
+        self.frame_lista.setObjectName(u"frame_lista")
+        self.frame_lista.setGeometry(QRect(811, 40, 220, 420))
+        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Preferred)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.frame_lista.sizePolicy().hasHeightForWidth())
+        self.frame_lista.setSizePolicy(sizePolicy1)
+        self.frame_lista.setMinimumSize(QSize(220, 420))
+        self.frame_lista.setMaximumSize(QSize(220, 420))
+        self.frame_lista.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_lista.setFrameShadow(QFrame.Shadow.Raised)
 
         self.retranslateUi(fundao)
 

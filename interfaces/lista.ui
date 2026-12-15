@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>240</width>
+    <height>460</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>240</width>
+    <height>460</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>240</width>
+    <height>460</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: transparent;
+border: none;</string>
+  </property>
+  <widget class="QTabWidget" name="tabWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>220</width>
+     <height>420</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>2</width>
+     <height>420</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>220</width>
+     <height>420</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: transparent;
+border: none;</string>
+   </property>
+   <property name="currentIndex">
+    <number>4</number>
+   </property>
+   <widget class="QWidget" name="Bem_Vindo">
+    <property name="minimumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <attribute name="title">
+     <string>Tab 1</string>
+    </attribute>
+   </widget>
+   <widget class="QWidget" name="bugou">
+    <property name="minimumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <attribute name="title">
+     <string>Tab 2</string>
+    </attribute>
+   </widget>
+   <widget class="QWidget" name="componentes">
+    <property name="minimumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <attribute name="title">
+     <string>Página</string>
+    </attribute>
+    <widget class="QListWidget" name="lista_componentes">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>0</y>
+       <width>220</width>
+       <height>420</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QListWidget {
+	background-color: rgba(8, 11, 10, 190);
+    border: 1px solid rgba(57, 255, 20, 120);
+    color: #A5B5A7;
+    border-radius: 5px;
+    font-family: 'Iceland';
+    font-size: 18px;
+    outline: none;
+}
+
+QListWidget::item {
+    background-color: #101410;
+    color: #A5B5A7;
+    padding: 8px;
+    border-bottom: 1px solid #174D17;
+}
+
+QListWidget::item:hover {
+    background-color: #1A241A;
+    color: #39FF14;
+}
+
+QListWidget::item:selected {
+    background-color: #39FF14;
+    color: #101410;
+}</string>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="imagens">
+    <property name="minimumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <attribute name="title">
+     <string>Página</string>
+    </attribute>
+    <widget class="QListWidget" name="lista_imagens">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>220</width>
+       <height>420</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QListWidget {
+	background-color: rgba(8, 11, 10, 190);
+    border: 1px solid rgba(57, 255, 20, 120);
+    color: #A5B5A7;
+    border-radius: 5px;
+    font-family: 'Iceland';
+    font-size: 18px;
+    outline: none;
+}
+
+QListWidget::item {
+    background-color: #101410;
+    color: #A5B5A7;
+    padding: 8px;
+    border-bottom: 1px solid #174D17;
+}
+
+QListWidget::item:hover {
+    background-color: #1A241A;
+    color: #39FF14;
+}
+
+QListWidget::item:selected {
+    background-color: #39FF14;
+    color: #101410;
+}</string>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="utilitarios">
+    <property name="minimumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>220</width>
+      <height>420</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <attribute name="title">
+     <string>Página</string>
+    </attribute>
+    <widget class="QListWidget" name="lista_utilitarios">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>220</width>
+       <height>420</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>220</width>
+       <height>420</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QListWidget {
+	background-color: rgba(8, 11, 10, 190);
+    border: 1px solid rgba(57, 255, 20, 120);
+    color: #A5B5A7;
+    border-radius: 5px;
+    font-family: 'Iceland';
+    font-size: 18px;
+    outline: none;
+}
+
+QListWidget::item {
+    background-color: #101410;
+    color: #A5B5A7;
+    padding: 8px;
+    border-bottom: 1px solid #174D17;
+}
+
+QListWidget::item:hover {
+    background-color: #1A241A;
+    color: #39FF14;
+}
+
+QListWidget::item:selected {
+    background-color: #39FF14;
+    color: #101410;
+}</string>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

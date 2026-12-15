@@ -1,7 +1,7 @@
 from PySide6 import QtWidgets , QtCore
 from PySide6.QtGui import QPixmap
 from interfaces import ui_PyChicoTabs
-from componentes import rodape , quadro, menu
+from componentes import rodape , quadro, menu, lista
 import os 
 
 
@@ -14,6 +14,20 @@ class PyChicoTabs_Sistema(ui_PyChicoTabs.Ui_fundao):
         self.rodape = rodape.Rodape_Sistema(self.frame_rodape)
         self.menu = menu.Menu_sistema(self.frame_menu)
         self.menu.CriaBotao("Componentes","Imagens","Utilitarios")
+
+        self.lista = lista.Lista_Sistema(self.frame_lista)
+
+        self.lista.lista_componentes.itemClicked.connect(
+            lambda item: self.tabWidget.setCurrentIndex(2)
+        )
+
+        self.lista.lista_imagens.itemClicked.connect(
+            lambda item: self.tabWidget.setCurrentIndex(3)
+        )
+
+        self.lista.lista_utilitarios.itemClicked.connect(
+            lambda item: self.tabWidget.setCurrentIndex(4)
+        )
 
         self.fundao.setStyleSheet("""
             QWidget#fundao {
